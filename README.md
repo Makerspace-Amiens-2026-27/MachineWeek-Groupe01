@@ -1,4 +1,4 @@
-# Nom du projet
+# Machine Week
 
 > [!IMPORTANT]
 > **À modifier** : ce repo a été créé depuis le template de projet du MakerSpace d'Amiens.
@@ -8,10 +8,14 @@
 
 Une phrase qui explique ce que fait le projet et pour qui.
 
-- **Documentation :** [site du projet](https://makerspace-amiens.github.io/template-project/) (sources dans [`docs/`](docs/))
+- **Documentation :** [site du projet](https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01) (sources dans [`docs/`](docs/))
 - **Fichiers du projet :** [`project/`](project/) (CAO, électronique, code)
 
 ## Équipe
 
-- Prénom Nom
-- Prénom Nom
+- Clément DELHOMMEAU
+- André JANSON
+- Paulin KOPZINSKY
+- Julien PIERRE
+- Louis CRESSENT
+- Jonas AKENANDE

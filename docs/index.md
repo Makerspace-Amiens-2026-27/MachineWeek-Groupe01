@@ -4,28 +4,16 @@ nav_order: 1
 title: Accueil
 permalink: /
 ---
+# Machine Week
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet Machine Week. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
+{: .note-title }
+>Notre Projet
 >
-> Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
-> les pages selon les besoins de votre projet.
->
-> Les guides pour prendre en main ce template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+> Le but du projet est de prendre en mains une petite fraiseuse a commande numérique, et la convertir en une machine qui peut jouer a un morpion.
+> Ceci est dans le cadre d'une semaine en collaboration entre les Bachelor AGRITEC 005 et les Bachelor SNTI.
 
-# Nom du projet
-
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
-
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
-
-[Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Notre repo GitHub](https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[Notre projet sur Fusion 360](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 {: .a_modifier }
 > Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
@@ -35,11 +23,6 @@ Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
 
 {% include model3d.html src="assets/models/Otto.glb" alt="Modèle 3D du robot Otto" %}
 
-{: .a_modifier }
-> Exportez votre assemblage au format **GLB** (glTF binaire) depuis Onshape
-> (clic droit sur l'onglet de l'assemblage > Exporter), placez-le dans `docs/assets/models/`,
-> remplacez `Otto.glb` ci-dessus par le nom de votre fichier, puis supprimez `Otto.glb`.
-> Gardez le fichier sous **25 Mo**.
 
 ## Poster
 

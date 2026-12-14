@@ -19,8 +19,13 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Clément DELHOMMEAU | AGRITEC 005 | [@Delnix7-d](https://github.com/Delnix7-d) |
+| André Janson | AGRITEC 005 | |
+| Paulin Kopzinsky | AGRITEC 005  | |
+| Julien Pierre | AGRITEC 005 ||
+| Louis Cressent| AGRITEC 005 ||
+| Jonas Akenande | SNTI 2A  | [@Akenande-Jonas](https://github.com/Akenande-Jonas)|
+
 
 ## Rôles
 
@@ -35,11 +40,11 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | André J. | Paulin K. Louis C. | Conception, impression, assemblage |
+| Électronique | Julien P. | Paulin K. | Schéma, câblage, PCB |
+| Logiciel / firmware | Clément D. | Jonas A. | Code embarqué, tests logiciels |
+| Coordination documentation | Clément D. | Jonas A. | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Jonas A. | Clément D. | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 

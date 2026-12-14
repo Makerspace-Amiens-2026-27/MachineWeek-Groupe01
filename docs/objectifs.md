@@ -6,15 +6,16 @@ title: Objectifs du projet
 
 # Objectifs du projet
 
-{: .a_supprimer }
-> Cette page pose le besoin **avant** toute solution technique : on y dit *quoi*
-> faire, pas *comment*. Répondez aux questions de chaque section, puis supprimez-les.
-> Voir [Définir son besoin et son cahier des charges](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/definir-son-besoin/).
+{: .note-title }
+>Machine Week
+>
+> Le but du projet est de partir d'un petite fraise a commande numérique de la marque VEVOR, et de la transformer en machine qui joue au morpion avec un autre utilisateur. 
+
 
 ## Contexte
 
-{: .a_modifier }
-> D'où vient le projet ? Qui l'a demandé ? Dans quel cadre (cours, concours, commande) ?
+{: .highlight }
+> Le projet est dans le cadre d'un échange entre les bachelor SNTI d'Unilasalle AMIENS, et les Bachelors AGRITEC d'Unilasalle BEAUVAIS
 
 ## Problème et public cible
 
