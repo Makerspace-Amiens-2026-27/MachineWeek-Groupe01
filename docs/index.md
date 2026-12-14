@@ -6,7 +6,7 @@ permalink: /
 ---
 
 {: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
+> Ce site est le **template de documentation** de votre projet Machine Week. Tout ce qui est
 > marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
 > est marqué « À supprimer » est une consigne à retirer avant le rendu final.
 >
