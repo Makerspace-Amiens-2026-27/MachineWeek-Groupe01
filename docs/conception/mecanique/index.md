@@ -14,8 +14,10 @@ has_children: true
 
 {% include model3d.html src="assets\models\support-stylo-5.glb" alt="Support a stylo" %}
 
-{: .a_modifier }
-> Décrivez l'assemblage général : principales pièces, procédés de fabrication
-> (impression 3D, découpe laser…), matériaux.
+{: .highlight }
+> Nous somme partit sur un support de cylindrique qui reprenais la place du motuer de la fraiseuse.
+
+![image solidworks](assets/images/sldw4.png)
+
 
 [📁 Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
