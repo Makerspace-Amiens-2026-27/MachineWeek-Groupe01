@@ -6,6 +6,8 @@ permalink: /
 ---
 # Machine Week
 
+![Logo du Projet](assets/images/logo_image.png)
+
 {: .note-title }
 >Notre Projet
 >

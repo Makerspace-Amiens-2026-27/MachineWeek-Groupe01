@@ -54,5 +54,4 @@ graph LR
     B --> C1[Crayon a la place de la fraise]
     B --> C2[Vision par logiciel]
     B --> C3[Capacité a gagné]
-    C1 --> D[Solution retenue]
 ```

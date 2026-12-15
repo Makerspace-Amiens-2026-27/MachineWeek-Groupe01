@@ -6,11 +6,6 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
-{: .a_supprimer }
-> Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
-> Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable
-> s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
-> Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
 
 ## Membres
 
@@ -38,16 +33,8 @@ title: Équipe et rôles
 ## Fonctionnement
 
 {: .highlight }
-> On ce réunis tout les jours de la semaine celon l'emplois du temps des Bach SNTI.
-> Pour les désacord technique nous votons a mains levée.
+> On se réunit tout les jours de la semaine selon l'emploi du temps des Bach SNTI.
+> Pour les désaccord technique nous votons a mains levée.
+> 
+> Pour la documentation, étant donnée que nous ne sommes que deux à savoir ecrire en Markdown, nous avons fais le choix d'utilisé un Word partagé pour que chacun documente et donc les deux responsables restransmettre sur le GitHub
 
-### Suivi des tâches (optionnel)
-
-{: .a_modifier }
-> Pour les équipes qui le souhaitent : suivez les tâches avec les **issues** et un
-> tableau **GitHub Projects**, en assignant chaque tâche
-> à un membre. Reliez le tableau à votre repo pour qu'il apparaisse dans l'onglet
-> Projects. Si vous ne l'utilisez pas, supprimez cette section.
-> Voir [Gérer son projet avec GitHub : Issues et Projects](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/gerer-projet-github/).
-
-[📋 Tableau de suivi du projet]({{ site.gh_edit_repository }}/projects){: .btn }

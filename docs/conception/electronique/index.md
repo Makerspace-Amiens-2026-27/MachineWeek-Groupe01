@@ -8,14 +8,12 @@ has_children: true
 
 # Électronique
 
-{: .a_supprimer }
-> Vue d'ensemble de la partie électronique : alimentation, microcontrôleur,
-> capteurs, actionneurs. Le détail de chaque carte ou module va dans une sous-page
-> (voir l'exemple **Carte principale**).
-> Voir [Documenter une carte électronique](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/documenter-carte-electronique/).
+## Carte éléctronique de la machine
 
-{: .a_modifier }
-> Décrivez l'architecture électronique (un schéma bloc suffit) et le bilan
-> d'alimentation (tension, consommation, autonomie).
+{: .highlight }
+> Voici les différentes prise de la carte ansi que sont sa docs d'usine :
 
-[📁 Fichiers KiCad]({{ site.gh_edit_repository }}/tree/main/project/ecad){: .btn }
+![Schema de Julien](images/Schema.png)
+
+![Schema de Vevor](images/Image1.png)
+Source : [Vevor](https://vevor.fr) 
