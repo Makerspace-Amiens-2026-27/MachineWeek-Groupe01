@@ -7,18 +7,13 @@ has_children: true
 
 # Journal de bord
 
-{: .a_supprimer }
-> Chaque membre de l'équipe tient **son propre** journal : une page par séance de
-> travail, pendant les heures prévues **ou en dehors**. 5 à 10 minutes en fin de
-> séance suffisent.
+{: .note-title }
+>Petite intro
+> 
+> Nous avons décidé de tenir un journal de bord pour suivre l'avancement de notre projet.
 >
-> **Ajouter une séance :**
-> 1. copiez le fichier `docs/journal/_modele-seance.md` dans **votre** dossier
->    (par exemple `docs/journal/etudiant-1/`) ;
-> 2. renommez la copie avec la date du jour : `2026-09-23.md` ;
-> 3. remplissez l'en-tête (`title`, `parent`) et les trois rubriques.
+> Nous avons choisi de présenter les tâches réalisées chaque jour par toute l'équipe, plutôt que de détailler le travail de chaque membre.
 >
-> Commencez le titre par la date au format `AAAA-MM-JJ` : les séances
-> s'afficheront alors dans l'ordre chronologique dans le menu.
+> Cela nous permet de garder une trace de notre travail, de voir notre progression et de noter les difficultés rencontrées.
 >
-> Voir [Tenir un journal de bord](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/journal-de-bord/).
+> Le journal nous aide également à mieux organiser les prochaines étapes du projet.
