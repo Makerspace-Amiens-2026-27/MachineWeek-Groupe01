@@ -26,10 +26,13 @@ G90
 > 
 > - G90 : Remet la machine en coordonnées absolues (bonne habitude pour éviter que les programmes suivants ne se comportent bizarrement).
 
-![Poster du projet](assets/images/Image1.jpg)
+
+
 
 {: .highlight}
-> Nous pouvons voir que la machine parcourt exactement la bonne distance.
+> Nous pouvons voir que la machine parcourt exactement la bonne distance.*
+> 
+> ![Poster du projet](assets/images/Image1.jpg)
 
 ## Test de l'axe Y
 
@@ -45,4 +48,22 @@ G90
 
 {: .highlight}
 > Ce qui nous a donné encore une fois la bonne distance, malgré une très légère marge d’erreur qui est dû au trait de stylo qui n’est pas parfait sur la photo :
+> 
 > ![Poster du projet](assets/images/Image2.jpg)
+
+## Test de l'axe Z
+
+{: .highlight}
+> Nous avons effectué la même opération pour l’axe Z :
+
+Nous avons alors envoyé la requête ci-dessous  :
+``` bash
+G91
+G1 Z20 F500
+G90
+```
+
+{: .highlight}
+> Ce qui nous a donné une bonne valeur en prenant la marge d’erreur d’un mètre, qui seul lui passait entre la fraise et la plaque :
+> 
+> ![Poster du projet](assets/images/Image3.jpg)
