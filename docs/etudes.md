@@ -6,11 +6,8 @@ title: Études et choix techniques
 
 # Études et choix techniques
 
-{: .a_supprimer }
-> Le cahier des charges dit *quoi* faire, cette page explique *comment* et **pourquoi** :
-> d'abord ce qui existe déjà, puis les tests rapides, puis les choix retenus.
-> Si vous avez beaucoup de choix à documenter, faites une sous-page par choix
-> (ajoutez `has_children: true` ici et `parent: Études et choix techniques` dans les sous-pages).
+
+<!-- (ajoutez `has_children: true` ici et `parent: Études et choix techniques` dans les sous-pages). -->
 
 ## Recherche de l'existant
 
@@ -26,37 +23,25 @@ title: Études et choix techniques
 | Tri par poids (balance) | Produit du commerce | Fiable, peu de composants | Ne distingue pas verre et plastique de même poids | Écarté : ne répond pas au besoin |
 | Vision par caméra | Forum robotique | Précis, flexible | Complexe à mettre en œuvre dans le délai | Écarté pour ce projet, piste pour une v2 |
 
-## Pré-étude de faisabilité
+## Choix techniques-
 
-{: .a_modifier }
-> Quels points techniques vous inquiétaient, et comment les avez-vous testés
-> rapidement (montage sur platine d'essai, pièce imprimée de test…) ? Résultats ?
-> Vous pouvez résumer ici et détailler les protocoles et mesures dans la page
-> [Tests et résultats](tests.md), avec un lien vers la section concernée.
+{: .highlight }
+> Nous avons choisi la fraiseuse a commande numérique de la marque VEVOR car elle a un cout réduit et parce qu'elle nous a été fournis par le Makerspaces
+ 
+La machine ce déplace sur 3 axe différent :
+ - Axe X : déplacement Horizontal
+ - Axe Y : déplacement Axial
+ - Axe Z : déplacement Vertical
 
-Exemple : test du capteur de couleur sous l'éclairage réel sur 30 déchets :
-27 correctement identifiés.
+Sur la machine le mouvement est transmis par un moteur qui met en rotation un axe fileté pour ensuite transmettre le mouvement mécanique aux différents objets (foret, perceuse, et la table…)
+- La course en Z par rapport au foret est de 40mm.
+- La course en X est de 300mm.
+- La course en Y est de 180mm.
+1 seule anomalie est présente sur notre machine, c’est l’absence de protège fil, sinon absence de jeu, de vis desserrer, de manque d’une pièce, ou encore d’un patinage.
 
-## Choix techniques
 
-{: .a_modifier }
-> Pour chaque choix difficile à remettre en cause (composant central, architecture,
-> procédé de fabrication), répondez aux quatre questions ci-dessous. Appuyez-vous
-> sur des arguments **techniques** : résultats de tests, performances, contraintes
-> du cahier des charges.
-> Voir [Tracer ses choix techniques](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/tracer-choix-techniques/).
 
-Un diagramme **FAST** aide à passer d'une fonction du cahier des charges aux
-solutions possibles :
 
-```mermaid
-graph LR
-    A[FP1 : trier les déchets] --> B[Détecter le type de déchet]
-    B --> C1[Capteur de couleur]
-    B --> C2[Vision par caméra]
-    B --> C3[Tri par poids]
-    C1 --> D[Solution retenue]
-```
 
 ### Choix : titre du choix
 

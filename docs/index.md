@@ -13,7 +13,7 @@ permalink: /
 > Ceci est dans le cadre d'une semaine en collaboration entre les Bachelor AGRITEC 005 et les Bachelor SNTI.
 
 [Notre repo GitHub](https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Fusion 360](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Notre projet sur Fusion 360](https://a360.co/4jSDsPR){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 {: .a_modifier }
 > Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
@@ -21,7 +21,7 @@ permalink: /
 
 ## Le projet en 3D
 
-{% include model3d.html src="assets/models/Otto.glb" alt="Modèle 3D du robot Otto" %}
+{% include model3d.html src="assets/models/Demarrages.glb" alt="Modèle 3D du robot Otto" %}
 
 
 ## Poster

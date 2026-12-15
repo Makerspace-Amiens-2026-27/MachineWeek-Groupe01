@@ -14,16 +14,14 @@ title: Équipe et rôles
 
 ## Membres
 
-{: .a_modifier }
-> Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions.
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
 | Clément DELHOMMEAU | AGRITEC 005 | [@Delnix7-d](https://github.com/Delnix7-d) |
-| André Janson | AGRITEC 005 | |
-| Paulin Kopzinsky | AGRITEC 005  | |
-| Julien Pierre | AGRITEC 005 ||
-| Louis Cressent| AGRITEC 005 ||
+| André Janson | AGRITEC 005 | Pas de compte |
+| Paulin Kopzinsky | AGRITEC 005  | Pas de compte |
+| Julien Pierre | AGRITEC 005 | Pas de compte |
+| Louis Cressent| AGRITEC 005 | Pas de compte |
 | Jonas Akenande | SNTI 2A  | [@Akenande-Jonas](https://github.com/Akenande-Jonas)|
 
 
@@ -40,18 +38,15 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | André J. | Paulin K. Louis C. | Conception, impression, assemblage |
-| Électronique | Julien P. | Paulin K. | Schéma, câblage, PCB |
+| Mécanique / CAO | André J. | Paulin K. Louis C. Julien P. | Conception, impression, assemblage |
 | Logiciel / firmware | Clément D. | Jonas A. | Code embarqué, tests logiciels |
 | Coordination documentation | Clément D. | Jonas A. | Cohérence du site, structure, relecture finale |
-| Coordination / planning | Jonas A. | Clément D. | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 
 {: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
-> Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
-> partie concernée, arbitrage par l'encadrant) ?
+> On ce réunis tout les jours de la semaine celon l'emplois du temps des Bach SNTI.
+> Pour les désacord technique nous votons a mains levée.
 
 ### Suivi des tâches (optionnel)
 
