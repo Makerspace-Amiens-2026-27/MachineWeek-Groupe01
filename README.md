@@ -19,3 +19,5 @@ Une phrase qui explique ce que fait le projet et pour qui.
 - Julien PIERRE
 - Louis CRESSENT
 - Jonas AKENANDE
+
+A pensé quand l'on code le site sur Git Bash clément: /c/Ruby33-x64/bin/ruby /c/Ruby33-x64/bin/bundle exec jekyll serve
