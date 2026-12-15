@@ -46,4 +46,4 @@ callouts:
     title: Attention
     color: red
   highlight:
-    color: yellow
+    color: green

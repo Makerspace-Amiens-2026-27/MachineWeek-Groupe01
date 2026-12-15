@@ -15,6 +15,9 @@ nav_order: 3
 > « Asservissement moteur », « Communication Bluetooth »).
 > Voir [Documenter son code et son firmware](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/documenter-code-firmware/).
 
+{: .note-title }
+> Nous allons
+
 ## Architecture du code
 
 {: .a_modifier }
