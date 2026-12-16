@@ -13,4 +13,18 @@ nav_order: 2
 >
 > Nous allons faire un morpion avec une ventouse, donc nous avons besoin d'un support a ventouse.
 >
+> Pour cela nous avons effectuer un premier essai pour determiné le diamètre necessaire pour faire passez le tyau de la ventouse.
 > 
+> Voici ce dessous le travail sur logiciel :
+
+![Image solidworks 7](assets/images/sldw7.png)
+
+{: .highlight}
+> Après impression 3D nous avons testez avec ce montage ci dessous ?
+> ![Image pièce avec ventouse](assets/images/Image12.png)
+> 
+> La ventouse et rentrer en force, le montage tient on arrive à déplacer les pièces de notre morpion. 
+>
+> Ensuite nous avons modélisez le même support pour le porte stylo mais avec un trou de 10 mm au lieu de 12 mm. 
+
+![Image solidworks 8](assets/images/sldw8.png)

@@ -1,4 +1,4 @@
-title: Machine Week # À MODIFIER : le nom de votre projet
+title: Machine Week 01 # À MODIFIER : le nom de votre projet
 description: Conversion d'une fraise a commande numérique en machine jouant au morpion # À MODIFIER : une phrase qui résume votre projet
 
 # À MODIFIER : l'adresse de VOTRE repo GitHub (sans "/" à la fin).
@@ -10,6 +10,9 @@ gh_edit_repository: "https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Gr
 
 # Thème
 theme: just-the-docs
+
+#Logo du site web
+favicon_ico: "/assets/images/logo.ico"
 
 # Paramètres optionnels de "Just the Docs"
 just_the_docs:

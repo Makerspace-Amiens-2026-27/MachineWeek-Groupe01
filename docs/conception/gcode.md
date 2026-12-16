@@ -34,7 +34,8 @@ G1 X150 Y0
 > Pour dessinné le logo nous avons envoyer un prompt a Chat GPT et il nous a donc fournie le GCODE.
 
 ``` bash
-Bonjour, peut tu me convertir cet image en gcode.
+Bonjour, peut tu me convertir cet image en gcode, sachant quel doit faire 15 cm par 15 cm. 
+Ce Gcode doit fonctionner sur une VEVOR 3018
 ```
 
 {: .highlight}

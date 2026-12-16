@@ -8,16 +8,8 @@ has_children: true
 
 # Mécanique
 
-
-
-## Le support a stylo
-
-{% include model3d.html src="assets\models\support-stylo-5.glb" alt="Support a stylo" %}
-
-{: .highlight }
-> Nous somme partit sur un support de cylindrique qui reprenais la place du motuer de la fraiseuse.
-
-![image solidworks](assets/images/sldw4.png)
-
+{: .highlight}
+> C'est ici que vosu retrouverez nos pages de CAO en 3D
+> Pour cela nous avons utilisé les logiciel Solidworks, Fusion 360, Onshape, et CAD assistant.
 
 [📁 Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
