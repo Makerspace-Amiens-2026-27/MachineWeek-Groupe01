@@ -63,4 +63,4 @@ nav_order: 1
 
 Procédé, réglages, temps de fabrication. Les fichiers sont dans le repo :
 [impression 3D]({{ site.gh_edit_repository }}/tree/main/project/mcad/3d-print),
-[découpe laser]({{ site.gh_edit_repository }}/tree/main/project/mcad/laser-cutting).
+

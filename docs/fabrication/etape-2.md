@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Étape 2 : assemblage"
-parent: Fabrication et assemblage
+parent: Code du jeux
 nav_order: 2
 ---
 

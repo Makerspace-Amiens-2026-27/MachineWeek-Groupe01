@@ -83,6 +83,10 @@ nav_order: 3
 
 ![Photo Rond et carré croix](assets/images/rd&cc2.jpg)
 
+### Fabrication
+
+Procédé découpe laser :
+[Découpe Laser]({{ site.gh_edit_repository }}/tree/main/project/mcad/laser-cutting)
 
 
 

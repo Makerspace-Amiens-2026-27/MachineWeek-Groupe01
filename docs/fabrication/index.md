@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Fabrication et assemblage
+title: Code du jeux
 nav_order: 6
 has_children: true
 ---
