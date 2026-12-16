@@ -1,8 +1,10 @@
 ---
 layout: default
-title: GCODE
+title: G-code
 parent: Conception
-nav_order: 4
+has_children: True
+nav_order: 3
+
 ---
 
 # GCODE
@@ -13,7 +15,11 @@ nav_order: 4
 ## Création de GCODE a la main
 
 {: .highlight }
-> Pour cela, nous avons opté pour un petit carré avec une croix au milieu. Cela nous a permis de comprendre comment fonctionne les coordonnés X, Y et Z.
+> Pour prendre en mains le Gcode nous avons ecrit a la mains du Gcode. 
+> 
+> Pour cela, nous avons opté pour un petit carré avec une croix au milieu.
+>  
+> Cela nous a permis de comprendre comment fonctionne les coordonnés X, Y et Z.
  
 ``` bash
 G1 X0 Y0 F1000
