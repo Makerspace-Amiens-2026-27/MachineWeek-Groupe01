@@ -47,6 +47,8 @@ callouts:
     color: red
   highlight:
     color: green
+
+  # non fonctionnel pour l'instant, mais prévu pour le futur
   highlight_y:
   color: yellow
   highlight_r:
