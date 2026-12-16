@@ -47,3 +47,9 @@ callouts:
     color: red
   highlight:
     color: green
+  highlight_y:
+  color: yellow
+  highlight_r:
+  color: red
+  highlight_b:
+  color: blue
