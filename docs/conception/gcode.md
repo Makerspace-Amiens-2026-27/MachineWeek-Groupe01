@@ -42,7 +42,7 @@ Ce Gcode doit fonctionner sur une VEVOR 3018
 > Une fois le Gcode recupérer nous avons effectuer le Zero comme il le demandais.
 > Puis nous avons lancé le dessin
 
-<video src="/conception/assets/video/Makerspace2.mp4" controls title="test le Projet" style="width: 100%;"></video>
+<video src="assets/video/Makerspace2.mp4" title="test le Projet" style="width: 100%;"></video>
 
 ## Environnement
 
