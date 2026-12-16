@@ -32,3 +32,5 @@ Le dossier `.pio/` (fichiers de compilation) est ignoré par git : ne le commite
    `firmware/mon-robot/`), pas la racine du repo : sinon PlatformIO ne détecte pas le projet.
 2. Branchez la carte en USB.
 3. Dans la barre du bas : **✓** pour compiler, **→** pour téléverser, **🔌** pour ouvrir le moniteur série.
+
+
