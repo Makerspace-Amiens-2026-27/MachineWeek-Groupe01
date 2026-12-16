@@ -21,7 +21,7 @@ has_children: true
 | Solution étudiée | Source | Avantages | Inconvénients | Ce qu'on retient |
 |---|---|---|---|---|
 | BlueSwan Morpion | Amazon.fr | Simple, orienté jouet | Objet simple a usage unique | [lien](https://www.amazon.fr/BlueSwan-Morpion-%C3%89lectronique-6%E2%80%91en%E2%80%911-Rechargeable/dp/B0FRQJLDQM/ref=sr_1_1_sspa?adgrpid=1362297640941453&dib=eyJ2IjoiMSJ9.nDp4cFzmfMtOoMJR5BdQr6M1FHPSuSJdsCF8rzB4rJTGecfofRhAcacuYx8DxlxqYwpsha88lgbwqDQKiN-ptSGw3xFMnmZjM32fALhXQBScZdFQExZyqRBjePwzTCgTJuKem4kd21JRMBssHQJdFq2doiAL6fqqsGxRgD9aOG4qJEA-rk_EEZk6qUiSG90Js5Nm1Lylqxb7PPpM1omcoeKUwCcyClqtHVfwK0-SgL7KAzqrushrWTrgNf24_irWEVI5Sx74cFQydfgXxdvfp95I55BDrOR5Gbhc1fIeT5Y.59eh0bQLzt-xxa-bQISiFYOjgmtXr-_KO2IqNAXDmCU&dib_tag=se&hvadid=85144030428073&hvbmt=bp&hvdev=c&hvlocphy=187351&hvnetw=o&hvqmt=p&hvtargid=kwd-85144874322860%3Aloc-66&hydadcr=888_2610307_379603&keywords=machine+a+morpion&mcid=505c5a74b5fd3505974d5919b76be86f&qid=1797326252&sr=8-1-spons&aref=RKa0gVUzMj&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
-| ERICC | [Quai-lab](https://quai-lab.com/ericc) | Fiable, peu de composants | Ne distingue pas verre et plastique de même poids | Écarté : ne répond pas au besoin |
+| ERICC | [Quai-lab](https://quai-lab.com/ericc) | Fiable, Logiciel de commande accessible | Obsolescence de élétronique, Aucune s'éécurité. | [lien](https://www.youtube.com/watch?v=xeybq_YswhQ) |
 
 ## Choix techniques-
 

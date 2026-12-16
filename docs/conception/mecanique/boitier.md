@@ -1,16 +1,17 @@
 ---
 layout: default
-title: Boîtier
+title: Support a stylo
 parent: Mécanique
 grand_parent: Conception
 nav_order: 1
 ---
 
-# Boîtier
+# Support a stylo en 3D 
 
-{: .a_modifier }
-> Page d'exemple pour **un** sous-ensemble mécanique : dupliquez-la pour chaque
-> sous-ensemble et renommez-la.
+{% include model3d.html src="assets\models\support-stylo-5.glb" alt="Support a stylo" %}
+
+{: .highlight }
+> Nous somme partit sur un support de cylindrique qui reprenais la place du motuer de la fraiseuse.
 
 ## Rôle
 
