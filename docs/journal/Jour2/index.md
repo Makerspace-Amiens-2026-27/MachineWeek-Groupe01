@@ -7,8 +7,7 @@ has_children: true
 
 # Jour 2
 
-{: .a_modifier }
-> 
+{: .note-title }
+> Séance 2 :  Découverte et utilisation de la machine.
 
-> (`title:`) et dans le `parent:` de chacune de vos séances** : c'est ce qui
-> relie vos séances à votre page.
+> Durant cette séance, nous avons découvert et utilisé la machine. Nous avons observé son fonctionnement et réalisé plusieurs essais. Nous avons également commencé à comprendre comment elle peut dessiner.
