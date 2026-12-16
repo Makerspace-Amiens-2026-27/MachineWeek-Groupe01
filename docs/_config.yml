@@ -50,8 +50,11 @@ callouts:
     color: red
   highlight:
     color: green
+  test:
+    title: Test
+    color: blue
 
-  # non fonctionnel pour l'instant, mais prévu pour le futur
+  # Encadrés de couleur pour mettre en évidence du texte dans les pages :
   highlight_y:
     color: yellow
   highlight_r:
