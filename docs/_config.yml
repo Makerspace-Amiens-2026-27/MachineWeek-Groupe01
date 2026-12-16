@@ -50,8 +50,8 @@ callouts:
 
   # non fonctionnel pour l'instant, mais prévu pour le futur
   highlight_y:
-  color: yellow
+    color: yellow
   highlight_r:
-  color: red
+    color: red
   highlight_b:
-  color: blue
+    color: blue
