@@ -33,8 +33,7 @@ title: Équipe et rôles
 ## Fonctionnement
 
 {: .highlight }
-> On se réunit tout les jours de la semaine selon l'emploi du temps des Bach SNTI.
-> Pour les désaccord technique nous votons a mains levée.
+> On se réunit tous les jours de la semaine selon l'emploi du temps des Bach SNTI.
+> Pour les désaccords technique nous votons à mains levées.
 > 
-> Pour la documentation, étant donnée que nous ne sommes que deux à savoir ecrire en Markdown, nous avons fais le choix d'utilisé un Word partagé pour que chacun documente et donc les deux responsables restransmettre sur le GitHub
-
+> Pour la documentation, étant donnée que nous ne sommes que deux à savoir écrire en Markdown, nous avons fait le choix d'utiliser un Word partagé pour que chacun documente et donc les deux responsables retransmettre sur le GitHub.

@@ -8,15 +8,16 @@ nav_order: 1
 # Dessin du logo avec ChatGPT
 
 {: .highlight }
-> Pour dessinné le logo nous avons envoyer un prompt a Chat GPT et il nous a donc fournie le GCODE.
+> Pour dessiner le logo, nous avons envoyé un prompt à Chat GPT et il nous a donc fournit le G-CODE.
 
 ``` bash
-Bonjour, peut tu me convertir cet image en gcode, sachant quel doit faire 15 cm par 15 cm. 
-Ce Gcode doit fonctionner sur une VEVOR 3018
+Bonjour, peux tu me convertir cette image en g-code, sachant qu'elle doit faire 15cm par 15cm. 
+Ce G-code doit fonctionner sur une VEVOR 3018
 ```
 
 {: .highlight}
-> Une fois le Gcode recupérer nous avons effectuer le Zero comme il le demandais.
-> Puis nous avons lancé le dessin
+> Une fois le G-code recupéré, nous avons effectué le Zéro comme il le demandait.
+>
+> Puis nous avons lancé le dessin.
 
 <video src="assets/video/Makerspace2.mp4" title="test le Projet" style="width: 100%;"></video>

@@ -13,7 +13,7 @@ nav_order: 1
 ## Matériel
 
 - Pièces imprimées en 3D (voir les fichiers dans le repo)
-- Plaque de contreplaqué 3 mm découpée au laser
+- Plaque de contreplaqué 3mm découpée au laser
 - Tournevis, pince, fer à souder
 
 ## Procédure

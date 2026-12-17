@@ -10,4 +10,4 @@ has_children: true
 {: .note-title }
 > Seance 1 : UTILISATION DE FUSION/ONSHAPE
 >
-> Nous avons pris connaissance du projet et des outils pour le realiser. Pour cela nous avons commencé par l'utilisation de OnShape/fusion pour la modelisation 3D et nous avons aussi effectué la découpe laser d'un boite
+> Nous avons pris connaissance du projet et des outils pour le réaliser. Pour cela nous avons commencé par l'utilisation de OnShape/fusion pour la modélisation 3D et nous avons aussi effectué la découpe laser d'un boite. Nous avons aussi recupéré une machine équipé d'une perseuse. cette machine sera madifiée, elle deviendra un machine a morpion. 

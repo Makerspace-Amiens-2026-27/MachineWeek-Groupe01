@@ -7,19 +7,17 @@ nav_order: 3
 
 ---
 
-# GCODE
+# G-CODE
 
 {: .highlight}
-> La machine lie du Gcode donc pour tout les déplacement donc nous utiliserons ce langage pour communiqué avec elle.
+> La machine lit du G-code donc pour tous les déplacements donc nous utiliserons ce langage pour communiquer avec elle.
 
-## Création de GCODE a la main
+## Création de G-CODE à la main
 
 {: .highlight }
-> Pour prendre en mains le Gcode nous avons ecrit a la mains du Gcode. 
-> 
-> Pour cela, nous avons opté pour un petit carré avec une croix au milieu.
->  
-> Cela nous a permis de comprendre comment fonctionne les coordonnés X, Y et Z.
+> - Pour prendre en main le G-code, nous avons écrit à la mainé du G-code.  
+> - Pour cela, nous avons opté pour un petit carré avec une croix au milieu.
+> - Cela nous a permis de comprendre comment fonctionne les coordonnés X, Y et Z.
  
 ``` bash
 G1 X0 Y0 F1000
@@ -37,16 +35,17 @@ G1 X150 Y0
 ## Dessin du logo avec ChatGPT
 
 {: .highlight }
-> Pour dessinné le logo nous avons envoyer un prompt a Chat GPT et il nous a donc fournie le GCODE.
+> Pour dessiner le logo, nous avons envoyé un prompt à Chat GPT et il nous a donc fournit le G-CODE.
 
 ``` bash
-Bonjour, peut tu me convertir cet image en gcode, sachant quel doit faire 15 cm par 15 cm. 
-Ce Gcode doit fonctionner sur une VEVOR 3018
+Bonjour, peux tu me convertir cette image en g-code, sachant qu'elle doit faire 15cm par 15cm. 
+Ce G-code doit fonctionner sur une VEVOR 3018
 ```
 
 {: .highlight}
-> Une fois le Gcode recupérer nous avons effectuer le Zero comme il le demandais.
-> Puis nous avons lancé le dessin
+> Une fois le G-code recupéré, nous avons effectué le Zéro comme il le demandait.
+>
+> Puis nous avons lancé le dessin.
 
 <video src="assets/video/Makerspace2.mp4" title="test le Projet" style="width: 100%;"></video>
 

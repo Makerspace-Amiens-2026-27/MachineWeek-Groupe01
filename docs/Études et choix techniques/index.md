@@ -26,9 +26,9 @@ has_children: true
 ## Choix techniques-
 
 {: .highlight }
-> Nous avons choisi la fraiseuse a commande numérique de la marque VEVOR car elle a un cout réduit et parce qu'elle nous a été fournis par le Makerspaces
+> Nous avons choisi la fraiseuse à commande numérique de la marque VEVOR car elle a un coût réduit et parce qu'elle nous a été fournie par le Makerspaces.
  
-La machine ce déplace sur 3 axe différent :
+La machine ce déplace sur 3 axes différents :
  - Axe X : déplacement Horizontal
  - Axe Y : déplacement Axial
  - Axe Z : déplacement Vertical
@@ -37,5 +37,6 @@ Sur la machine le mouvement est transmis par un moteur qui met en rotation un ax
 - La course en Z par rapport au foret est de 40mm.
 - La course en X est de 300mm.
 - La course en Y est de 180mm.
-1 seule anomalie est présente sur notre machine, c’est l’absence de protège fil, sinon absence de jeu, de vis desserrer, de manque d’une pièce, ou encore d’un patinage.
+>
+> 1 seule anomalie est présente sur notre machine, c’est l’absence de protège fil, sinon absence de jeu, de vis desserrer, de manque d’une pièce, ou encore d’un patinage.
 
