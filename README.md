@@ -1,12 +1,10 @@
 # Machine Week
 
-> [!IMPORTANT]
-> **À modifier** : ce repo a été créé depuis le template de projet du MakerSpace d'Amiens.
-> Remplacez ce README par la présentation de votre projet.
-> Les guides d'utilisation du template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+{: .note-title}
+> Detournement d'une fraiseuse a commande numérique
+>
+> Le but de cet semaine est de convertir une fraiseuse a commande numérique de la marque VEVOR en un jeux de morpion, Ceci est dans le cadre d'un échange entre les Bachelors AGRITEC 005 de Beauvais et Les Bachelors SNTI d'Amiens
 
-Une phrase qui explique ce que fait le projet et pour qui.
 
 - **Documentation :** [site du projet](https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01) (sources dans [`docs/`](docs/))
 - **Fichiers du projet :** [`project/`](project/) (CAO, électronique, code)

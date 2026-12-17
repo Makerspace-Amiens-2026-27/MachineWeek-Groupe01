@@ -21,16 +21,11 @@ permalink: /
 {% include model3d.html src="assets/models/support-stylo-5.glb" alt="Notre conception 3D" %}
 
 
-## Poster
-
-![Poster du projet](assets/images/poster.jpg)
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/poster.jpg` par votre poster (image de moins de **2 Mo**).
-
 ## Vidéo
 
-<video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
+
+<video controls src="assets/video/WhatsApp Video 2026-12-17 at 12.00.37.mp4" title="Title"></video>
+
 
 {: .a_modifier }
 > Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
