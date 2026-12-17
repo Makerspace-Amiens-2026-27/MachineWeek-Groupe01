@@ -7,8 +7,7 @@ has_children: true
 
 # Jour 3
 
-{: .a_modifier }
-> 
-
-> (`title:`) et dans le `parent:` de chacune de vos séances** : c'est ce qui
-> relie vos séances à votre page.
+{: .note-title }
+> Seance 3 : Approfondissement des recherches.
+>
+> Pendant cette séance, nous avons pu rattraper notre retard et nous avons aussi pu avancer efficacement. Nous avons travaillé d'avantage sur la machine. 

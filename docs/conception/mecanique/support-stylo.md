@@ -6,7 +6,7 @@ grand_parent: Conception
 nav_order: 1
 ---
 
-# Support a stylo en 3D 
+# Support à stylo en 3D 
 
 {% include model3d.html src="assets\models\support-stylo-5.glb" alt="Support a stylo" %}
 
@@ -15,19 +15,19 @@ nav_order: 1
 ## Conception du support
 
 {: .highlight }
-> Sur la photo si dessus nous avons fait un cylindre de 45 MM pour pouvoir le mettre directement sur le porte outils de la machine VEVOR.
-> Pour mettre le stylo le trou et de 12 MM ce qui et la dimension de notre stylo l'épaisseur de la pièce fait 6 MM.
+> Sur la photo si dessus nous avons fait un cylindre de 45mm pour pouvoir le mettre directement sur le porte outil de la machine VEVOR.
+> Pour mettre le stylo, le trou est de 12mm, ce qui est la dimension de notre stylo, l'épaisseur de la pièce fait 6mm.
 > 
 
 ![image solidworks 1](assets/images/sldw1.png)
 
 {: .note-title }
-> Difictulté 1 :
+> Difficultée 1 :
 > 
-> La première difficulté rencontrée a été que le stylo tenait très mal dans le porte stylo car il y avait que 1.5 cm qui tenais le stylo, l'insert en laiton avait que 3 mm pour tenir aux lieux de 6 MM.
-> Ce qui influençait sur l'écriture avec le VEVOR car le stylo bougé.
-> Une difficulté a été la solidité de l'ensemble car chaque rond était tenu que par 3 millimètres d'épaisseur.
-> Vous pouvez le visualisé si dessous
+> La première difficultée rencontrée a été que le stylo tenait très mal dans le porte stylo car il y avait que 1.5cm qui tenait le stylo, l'insert en laiton avait que 3mm pour tenir au lieu de 6mm.
+> Ce qui influençait sur l'écriture avec le VEVOR car le stylo bougeait.
+> Une autre difficultée a été la solidité de l'ensemble car chaque rond était tenu que par 3mm d'épaisseur.
+> Vous pouvez le visualisé ci-dessous:
 
 ![image solidworks 2](assets/images/sldw2.png)
 ![image solidworks 3](assets/images/sldw3.png)
@@ -36,17 +36,17 @@ nav_order: 1
 
 
 {: .note-title }
-> Difficulté 2 :
+> Difficultée 2 :
 > 
 > Après avoir fini l’impression de notre premier porte-feutre, nous avons rencontré un problème. L’épaisseur de notre pièce n’était pas suffisante, alors nous n’avons pas pu mettre en place l’insert dans celle-ci.
-> Visulaisez si dessous
+> Visulaisez ci-dessous:
 
 ![image support 1](assets/images/Image7.jpg)
 
 {: .note-title}
 > Nouvelle modélisation :
 > 
-> Pour répondre à nos deux problématique (la solidité, et l’épaisseur), nous avons décidé de refaire notre modélisation afin d’y apporter quelques modifications.
+> Pour répondre à nos deux problématiques (la solidité et l’épaisseur), nous avons décidé de refaire notre modélisation afin d’y apporter quelques modifications.
 > Il garde les mêmes dimensions que le précédent.
 
 ![image solidworks 6](assets/images/sldw6.png)

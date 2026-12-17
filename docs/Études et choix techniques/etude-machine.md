@@ -11,7 +11,7 @@ nav_order: 1
 {: .note-title }
 > Pour commencer
 >
-> Nous avons relevez la version du Firmware en place sur la machine via le logiciel UGS, afin de communiquer avec la machine depuis un ordinateur
+> Nous avons relevé la version du Firmware en place sur la machine via le logiciel UGS, afin de communiquer avec la machine depuis un ordinateur.
 
 Nous avons utilisé la commande : 
 ``` bash
@@ -25,7 +25,7 @@ ok
 ```
 
 {: .highlight }
-> Ensuite pour comprendre le foncrionnement de la machine nous avons récupérer la liste complète des réglages de machines :
+> Ensuite pour comprendre le fonctionnement de la machine nous avons récupéré la liste complète des réglages de machines :
 
 Avec la commande suivante :
 ``` bash
@@ -93,6 +93,6 @@ ok
 > 
 > La fraiseuse se déplace correctement sur ses 2 axes (X et Z), ainsi que la plateforme sur son axe Y. Les moteurs fonctionnent également correctement.
 >  
-> Ayant compris et analyser le fonctionnement de la machine, nous avons pu régler comme il faut notre machine.
+> Ayant compris et analyser le fonctionnement de la machine, nous avons pu la régler comme il le faut.
 >  
-> Et enfin, nous avons remarqué un manque de protection des fils électriques de notre machines. 
+> Et enfin, nous avons remarqué un manque de protection des fils électriques de notre machine. 

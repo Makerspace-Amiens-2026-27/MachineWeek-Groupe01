@@ -5,7 +5,7 @@ parent: Code du jeux
 nav_order: 2
 ---
 
-# Étape 2 : assemblage
+# Étape 2 : Assemblage
 
 {: .a_modifier }
 > Page d'exemple : dupliquez-la pour chaque étape, renommez-la et changez `nav_order`.

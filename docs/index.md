@@ -11,8 +11,8 @@ permalink: /
 {: .note-title }
 >Notre Projet
 >
-> Le but du projet est de prendre en mains une petite fraiseuse a commande numérique, et la convertir en une machine qui peut jouer a un morpion.
-> Ceci est dans le cadre d'une semaine en collaboration entre les Bachelor AGRITEC 005 et les Bachelor SNTI.
+> Le but du projet est de prendre en main une petite fraiseuse à commande numérique et de la convertir en une machine qui peut jouer à un morpion.
+> Ceci est dans le cadre d'une semaine en collaboration entre les Bachelors AGRITEC 005 et les Bachelors SNTI.
 
 [Notre repo GitHub](https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 

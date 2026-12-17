@@ -11,7 +11,7 @@ has_children: true
 ## Carte éléctronique de la machine
 
 {: .highlight }
-> Voici les différentes prise de la carte ansi que sont sa docs d'usine :
+> Voici les différentes prise de la carte ansi que sa documentation d'usine :
 
 ![Schema de Julien](assets/images/Schema.png)
 
