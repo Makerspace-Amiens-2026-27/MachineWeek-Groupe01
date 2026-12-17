@@ -23,14 +23,4 @@ permalink: /
 
 ## Vidéo
 
-
 <video controls src="assets/video/WhatsApp Video 2026-12-17 at 12.00.37.mp4" title="Title"></video>
-
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
-> - 1 min 30 au format vertical ;
-> - présentation du projet, fonctionnement, vues du prototype, conclusion ;
-> - moins de **25 Mo** (exportez en 720p, par exemple avec HandBrake).
->
-> Voir [Créer le poster et la vidéo de présentation](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/poster-video-presentation/).
