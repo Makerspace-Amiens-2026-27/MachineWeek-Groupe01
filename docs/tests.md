@@ -25,20 +25,20 @@ title: Tests et résultats
 | N° | Fonction / Objectif | Critère à respecter | Niveau d'exigence | Validité |
 |----|---------------------|---------------------|-------------------|-------------------------|
 | 1 | Jouer au morpion | La fraiseuse doit pouvoir jouer une partie de morpion contre un joueur. | Partie complète et fonctionnelle | ✅ |
-| 2 | Manipuler les pièces | La ventouse doit réussir à attraper les pièces X et O. | Aucune pièce ne doit tomber lors de la prise. | Tester la prise des différentes pièces. |
-| 3 | Déplacer les pièces | La machine doit transporter les pièces jusqu'aux cases choisies. | Aucun décrochage pendant le déplacement. | Effectuer plusieurs déplacements avec la ventouse. |
-| 4 | Respecter les dimensions | La machine doit placer les pièces sur une grille de 113 × 113 mm. | Grille de 3 lignes et 3 colonnes (9 cases). | Mesurer la grille et vérifier les coordonnées. |
-| 5 | Positionner les pièces | Les pièces doivent être déposées au centre des cases. | Précision souhaitée de ± 1 mm. | Mesurer l'écart entre la pièce et le centre de la case. |
-| 6 | Automatiser les déplacements | Les mouvements doivent être réalisés automatiquement avec du G-code. | Exécution correcte des commandes programmées. | Lancer un programme G-code et observer les déplacements. |
-| 7 | Respecter le cycle de fonctionnement | La machine doit descendre, attraper, remonter, déplacer, déposer et revenir en attente. | Cycle complet réalisé automatiquement. | Observer et valider chaque étape du cycle. |
-| 8 | Respecter le temps de jeu | Une partie complète doit être réalisée rapidement. | Moins de 10 minutes, pauses comprises. | Chronométrer une partie complète. |
-| 9 | Respecter les coordonnées | La fraiseuse doit atteindre les positions programmées. | Écart maximal souhaité de ± 1 mm au dépôt. | Comparer les positions réelles aux coordonnées du G-code. |
-| 10 | Assurer une concurrence au joueur | La machine doit pouvoir jouer de manière cohérente et compétitive. | Jouer des coups valides et chercher à gagner ou à bloquer l'adversaire. | Réaliser plusieurs parties contre la machine. |
-| 11 | Maîtriser le logiciel | Comprendre et utiliser le logiciel de commande de la fraiseuse. | Être capable de programmer et d'exécuter les déplacements. | Réaliser des tests de commandes G-code. |
-| 12 | Modéliser les pièces | Concevoir les pièces nécessaires au projet (support de ventouse, porte-stylo, etc.). | Pièces adaptées aux dimensions et aux contraintes de la machine. | Vérifier les modèles 3D sur Fusion 360, SolidWorks ou Onshape. |
-| 13 | Fabriquer les pièces | Utiliser les imprimantes 3D et les découpeuses laser. | Pièces fabriquées et fonctionnelles. | Tester l'assemblage et le fonctionnement des pièces. |
-| 14 | Assurer la répétabilité | La machine doit pouvoir reproduire les mêmes déplacements. | Positionnement correct lors de plusieurs essais. | Répéter plusieurs fois le même cycle. |
-| 15 | Valider le projet complet | Tous les éléments doivent fonctionner ensemble. | Réaliser une partie complète sans intervention manuelle sur les déplacements des pièces. | Effectuer une démonstration finale. |
+| 2 | Manipuler les pièces | La ventouse doit réussir à attraper les pièces X et O. | Aucune pièce ne doit tomber lors de la prise. | ✅ |
+| 3 | Déplacer les pièces | La machine doit transporter les pièces jusqu'aux cases choisies. | Aucun décrochage pendant le déplacement. | ✅ |
+| 4 | Respecter les dimensions | La machine doit placer les pièces sur une grille de 113 × 113 mm. | Grille de 3 lignes et 3 colonnes (9 cases). | ✅ |
+| 5 | Positionner les pièces | Les pièces doivent être déposées au centre des cases. | Précision souhaitée de ± 1 mm. | ❌ |
+| 6 | Automatiser les déplacements | Les mouvements doivent être réalisés automatiquement avec du G-code. | Exécution correcte des commandes programmées. | ✅ |
+| 7 | Respecter le cycle de fonctionnement | La machine doit descendre, attraper, remonter, déplacer, déposer et revenir en attente. | Cycle complet réalisé automatiquement. | ✅ |
+| 8 | Respecter le temps de jeu | Une partie complète doit être réalisée rapidement. | Moins de 10 minutes, pauses comprises. | ❌ |
+| 9 | Respecter les coordonnées | La fraiseuse doit atteindre les positions programmées. | Écart maximal souhaité de ± 1 mm au dépôt. | ✅ |
+| 10 | Assurer une concurrence au joueur | La machine doit pouvoir jouer de manière cohérente et compétitive. | Jouer des coups valides et chercher à gagner ou à bloquer l'adversaire. | ✅ |
+| 11 | Maîtriser le logiciel | Comprendre et utiliser le logiciel de commande de la fraiseuse. | Être capable de programmer et d'exécuter les déplacements. | ✅ |
+| 12 | Modéliser les pièces | Concevoir les pièces nécessaires au projet (support de ventouse, porte-stylo, etc.). | Pièces adaptées aux dimensions et aux contraintes de la machine. | ✅ |
+| 13 | Fabriquer les pièces | Utiliser les imprimantes 3D et les découpeuses laser. | Pièces fabriquées et fonctionnelles. | ✅ |
+| 14 | Assurer la répétabilité | La machine doit pouvoir reproduire les mêmes déplacements. | Positionnement correct lors de plusieurs essais. | ✅ |
+| 15 | Valider le projet complet | Tous les éléments doivent fonctionner ensemble. | Réaliser une partie complète sans intervention manuelle sur les déplacements des pièces. | ✅ |
 
 
 
