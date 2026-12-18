@@ -104,7 +104,7 @@ VERSION_MOTEUR = 3
 # !!! LES VALEURS CI-DESSOUS SONT DES EXEMPLES : REMPLACEZ-LES !!!
 
 #            (X,    Y,    Z)  dans le repère de travail d'UGS
-POINT_ZERO = (-63.974, -66.488, -18.001)
+POINT_ZERO = (-220.219, -1.793, -26.003)
 
 # Positions relatives au point zéro (ici : centre de la case 5 = 0, 0)
 #            case : (X,     Y)
@@ -140,8 +140,8 @@ RESERVE_ROBOT = [
 
 # Hauteurs Z (mm, relatives au point zéro = dessus du socle)
 Z_SECURITE = 15.0   # hauteur de déplacement (au-dessus de TOUTES les pièces)
-Z_RESERVE  = 3.5    # hauteur où la ventouse saisit une pièce dans la réserve
-Z_CASE     = 4.0    # hauteur où la ventouse dépose une pièce sur une case
+Z_RESERVE  = 1.0    # hauteur où la ventouse saisit une pièce dans la réserve
+Z_CASE     = 1.0    # hauteur où la ventouse dépose une pièce sur une case
                     # (= hauteur du dessus de la pièce posée, -0,5 mm environ
                     #  pour bien écraser la ventouse)
 

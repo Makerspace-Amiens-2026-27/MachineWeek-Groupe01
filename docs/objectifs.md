@@ -21,6 +21,7 @@ title: Objectifs du projet
 
 {: .highlight }
 > A la fin du projet le but est d'avoir une machine capable de jouer au morpion en autonomie avec une personne, avec des temps de réponse adapté et une capacité de jouer correctement.
+
 ## Cahier des charges
 
 {: .highlight}
